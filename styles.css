@@ -1,0 +1,26 @@
+/* Progress bar filling animation scripts */
+.bg-cyan-400 {
+    animation: progressFill 1s cubic-bezier(0.1, 1, 0.1, 1) forwards;
+    transform-origin: left;
+}
+
+@keyframes progressFill {
+    from { transform: scaleX(0); }
+    to { transform: scaleX(1); }
+}
+
+/* Fluid card responsiveness */
+.grid div {
+    transition: all 0.2s cubic-bezier(0.16, 1, 0.3, 1);
+}
+/* Animated countdown bar helper */
+.timeline-ticker {
+    width: 100%;
+    animation: countdownProgress 6s linear infinite;
+    transform-origin: left;
+}
+
+@keyframes countdownProgress {
+    from { transform: scaleX(1); }
+    to { transform: scaleX(0); }
+}
